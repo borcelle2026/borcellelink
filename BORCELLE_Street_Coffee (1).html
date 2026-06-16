@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BORCELLE Street Coffee</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#04130A;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.2);
+backdrop-filter:blur(10px);
+z-index:999;
+}
+
+.logo{
+font-size:30px;
+font-weight:800;
+color:#fff;
+}
+
+.logo span{
+color:#5CFF94;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:30px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#5CFF94;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content h1{
+font-size:90px;
+font-weight:800;
+}
+
+.hero-content h1 span{
+color:#5CFF94;
+}
+
+.hero-content p{
+font-size:22px;
+margin-top:10px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#5CFF94;
+color:#04130A;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+}
+
+section{
+padding:100px 8%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+.title span{
+color:#5CFF94;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.card{
+background:#0A2415;
+padding:25px;
+border-radius:20px;
+transition:.3s;
+border:1px solid rgba(255,255,255,.1);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 40px rgba(92,255,148,.2);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#5CFF94;
+}
+
+.item{
+display:flex;
+justify-content:space-between;
+margin-bottom:12px;
+}
+
+.best{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.best-card{
+background:linear-gradient(135deg,#0A2415,#12482A);
+padding:30px;
+border-radius:20px;
+text-align:center;
+}
+
+.best-card h3{
+font-size:22px;
+margin-bottom:10px;
+}
+
+.best-card p{
+color:#5CFF94;
+font-size:22px;
+font-weight:700;
+}
+
+.contact{
+text-align:center;
+background:#0A2415;
+}
+
+.contact h2{
+margin-bottom:20px;
+}
+
+footer{
+padding:25px;
+text-align:center;
+background:#000;
+}
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+color:white;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:55px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+BORCELLE<span>.</span>
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#best">Best Seller</a>
+<a href="#menu">Menu</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>BORCELLE<span>.</span></h1>
+
+<p>Let's Have Coffee ☕</p>
+
+<a href="#menu" class="btn">
+Explore Menu
+</a>
+
+</div>
+
+</section>
+
+<section id="best">
+
+<h2 class="title">
+Best <span>Seller</span>
+</h2>
+
+<div class="best">
+
+<div class="best-card">
+<h3>Butterscotch Latte</h3>
+<p>Rp20.000</p>
+</div>
+
+<div class="best-card">
+<h3>Salted Caramel</h3>
+<p>Rp20.000</p>
+</div>
+
+<div class="best-card">
+<h3>Caramel Macchiato</h3>
+<p>Rp20.000</p>
+</div>
+
+<div class="best-card">
+<h3>Aren Latte</h3>
+<p>Rp18.000</p>
+</div>
+
+<div class="best-card">
+<h3>Red Velvet Latte</h3>
+<p>Rp18.000</p>
+</div>
+
+<div class="best-card">
+<h3>Iced Choco Creamy</h3>
+<p>Rp16.000</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="menu">
+
+<h2 class="title">
+Our <span>Menu</span>
+</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+
+<h3>Coffee ☕</h3>
+
+<div class="item"><span>Americano</span><span>15K</span></div>
+<div class="item"><span>Spanish Latte</span><span>17K</span></div>
+<div class="item"><span>Butterscotch</span><span>20K</span></div>
+<div class="item"><span>Aren Latte</span><span>18K</span></div>
+<div class="item"><span>Hazelnut Latte</span><span>18K</span></div>
+<div class="item"><span>Salted Caramel</span><span>20K</span></div>
+<div class="item"><span>Pandan Latte</span><span>18K</span></div>
+<div class="item"><span>Vanilla Latte</span><span>18K</span></div>
+
+</div>
+
+<div class="card">
+
+<h3>Non Coffee 🥤</h3>
+
+<div class="item"><span>Iced Choco Creamy</span><span>16K</span></div>
+<div class="item"><span>Iced Red Velvet</span><span>18K</span></div>
+<div class="item"><span>Iced Vanilla Milk</span><span>18K</span></div>
+<div class="item"><span>Caramel Macchiato</span><span>20K</span></div>
+<div class="item"><span>Iced Milo Milk</span><span>17K</span></div>
+<div class="item"><span>Strawberry Milk</span><span>18K</span></div>
+<div class="item"><span>Taro Milk</span><span>18K</span></div>
+<div class="item"><span>Signature Matcha</span><span>18K</span></div>
+
+</div>
+
+<div class="card">
+
+<h3>Food & Snacks 🍟</h3>
+
+<div class="item"><span>Roti Bakar</span><span>16K</span></div>
+<div class="item"><span>Pop Mie</span><span>10K</span></div>
+<div class="item"><span>Stik Goroho</span><span>15K</span></div>
+<div class="item"><span>Kentang Goreng</span><span>15K</span></div>
+<div class="item"><span>Piscok</span><span>18K</span></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2 class="title">
+Contact <span>Us</span>
+</h2>
+
+<p>📱 WhatsApp : 081523641632</p>
+<br>
+<p>📸 Instagram : @borcelleeeee_</p>
+<br>
+<p>🎵 TikTok : @borcellee_</p>
+<br>
+<p>🕒 Open Everyday 15.00 WITA - Until Finish</p>
+
+</section>
+
+<footer>
+
+BORCELLE STREET COFFEE © 2026
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/6281523641632">
+☎
+</a>
+
+</body>
+</html>
